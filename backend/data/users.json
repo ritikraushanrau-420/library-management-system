@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1771306351468",
+    "username": "Ritik Raushan",
+    "password": "12345678",
+    "role": "admin"
+  },
+  {
+    "id": "1771306429999",
+    "username": "Rahul raj",
+    "password": "1234",
+    "role": "user"
+  },
+  {
+    "id": "1771407083842",
+    "username": "Ankit Pathak",
+    "password": "12345",
+    "role": "user"
+  }
+]

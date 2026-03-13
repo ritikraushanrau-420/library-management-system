@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "category": "Fiction",
+    "status": "available"
+  },
+  {
+    "id": "2",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "category": "Fiction",
+    "status": "borrowed"
+  },
+  {
+    "id": "3",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "status": "available"
+  },
+  {
+    "id": "4",
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "category": "Fiction",
+    "status": "available"
+  },
+  {
+    "id": "1771307055099",
+    "title": "RS AGRAWAL",
+    "author": "RS AGRAWAL",
+    "category": "MATH",
+    "status": "available"
+  },
+  {
+    "id": "1771307140663",
+    "title": "INDIA OF MY DREAM",
+    "author": "MAHATMA GANDHI",
+    "category": "FICTION",
+    "status": "available"
+  },
+  {
+    "id": "1771307232176",
+    "title": "THE GOLD OF SMALL THINGS",
+    "author": "ARUNDHATI ROY",
+    "category": "FICTION",
+    "status": "available"
+  },
+  {
+    "id": "1771407784883",
+    "title": "THE GOLDEN BOOK ",
+    "author": "RITIK RAUSHAN",
+    "category": "FICTION",
+    "status": "borrowed"
+  },
+  {
+    "id": "1771476394907",
+    "title": "RAM CHARITRA MANAS ",
+    "author": "RAM",
+    "category": "FICTION",
+    "status": "borrowed"
+  }
+]
